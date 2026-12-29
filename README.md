@@ -4,7 +4,9 @@ Django REST and Channels backend for the Real-Connect web and mobile application
 
 ## Runtime services
 
+
 Production runs these processes from the same application image:
+
 
 - **Web / ASGI:** Uvicorn serving HTTP APIs and WebSocket connections.
 - **Celery worker:** asynchronous jobs such as notifications and scheduled work.
